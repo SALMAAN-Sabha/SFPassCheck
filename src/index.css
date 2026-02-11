@@ -1,0 +1,261 @@
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #ffffff;
+  background-color: #050505;
+  /* Deep Black */
+
+  --primary-color: #bd34fe;
+  /* Neon Purple */
+  --secondary-color: #4dffff;
+  /* Cyan */
+  --bg-card: rgba(20, 20, 20, 0.6);
+  --bg-input: rgba(40, 40, 40, 0.6);
+
+  --meter-weak: #ff2a2a;
+  --meter-fair: #ff9f1c;
+  --meter-good: #fdd835;
+  --meter-strong: #00e676;
+  --meter-excellent: #4dffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: #050505;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.section {
+  min-height: auto;
+  padding: 1.5rem 1rem;
+  /* Further Reduced padding */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  scroll-margin-top: 50px;
+}
+
+/* Contact Section Specific Compact Styles */
+#contact .card {
+  padding: 2rem;
+  max-width: 500px;
+}
+
+#contact h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+#contact .contact-info {
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+#contact a {
+  font-size: 1rem;
+}
+
+
+/* Glassmorphism Card - Dark Mode */
+.card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(189, 52, 254, 0.2);
+  /* Purple Border */
+  padding: 3rem;
+  border-radius: 24px;
+  box-shadow: 0 0 40px rgba(189, 52, 254, 0.15);
+  /* Purple Glow */
+  text-align: center;
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Larger Home/Checker Section */
+#home .card {
+  max-width: 1000px;
+  padding: 2.5rem;
+  /* Reduced internal padding to fit content better */
+}
+
+h1 {
+  font-size: 2.5em;
+  /* Slightly smaller to save space */
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+  font-weight: 800;
+  letter-spacing: -2px;
+  color: #fff;
+  text-shadow: 0 0 20px rgba(189, 52, 254, 0.6);
+  /* Purple Glow Text */
+}
+
+.subtitle {
+  color: #aaa;
+  margin-bottom: 1.5rem;
+  /* Reduced margin */
+  font-size: 1.1em;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+/* Password Input */
+.password-input-container {
+  margin-bottom: 1.5rem;
+  /* Reduced margin */
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-field {
+  width: 100%;
+  padding: 1rem 3.5rem 1rem 1rem;
+  /* Compact padding */
+  font-size: 1.8rem;
+  /* Big Text */
+  background-color: var(--bg-input);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: #fff;
+  outline: none;
+  transition: all 0.3s ease;
+  font-family: 'JetBrains Mono', monospace;
+  height: auto;
+  letter-spacing: 1px;
+}
+
+.password-field::placeholder {
+  font-size: 1.1rem;
+  /* Smaller placeholder to ensure it fits */
+  opacity: 0.6;
+  letter-spacing: normal;
+}
+
+.password-field:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 25px rgba(189, 52, 254, 0.4);
+  background-color: rgba(60, 60, 60, 0.9);
+}
+
+.toggle-visibility {
+  position: absolute;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: #ccc;
+  font-size: 0.9rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  backdrop-filter: blur(5px);
+}
+
+.toggle-visibility:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Strength Meter */
+.strength-meter {
+  margin-bottom: 2.5rem;
+  text-align: left;
+}
+
+.strength-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.meter-bar-bg {
+  height: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.meter-bar-fill {
+  height: 100%;
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.4s ease;
+  box-shadow: 0 0 15px currentColor;
+  /* Neon Glow */
+}
+
+/* Feedback List */
+.feedback-list {
+  text-align: left;
+  background-color: rgba(255, 42, 42, 0.1);
+  border: 1px solid rgba(255, 42, 42, 0.3);
+  padding: 1.2rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.feedback-list h3 {
+  margin: 0 0 0.8rem 0;
+  font-size: 1rem;
+  color: #ff4d4d;
+  font-weight: 700;
+}
+
+.feedback-list ul {
+  padding-left: 1.2rem;
+  margin: 0;
+  color: #ffcccc;
+}
+
+.feedback-list li {
+  margin-bottom: 0.4rem;
+}
+
+.entropy-display {
+  color: var(--secondary-color);
+  margin-top: 1.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.pwned-warning {
+  background: rgba(255, 0, 0, 0.2);
+  border: 1px solid rgba(255, 0, 0, 0.5);
+  color: #ff9999;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.2);
+}
+
+.checking-pwned {
+  color: #aaa;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  font-style: italic;
+}

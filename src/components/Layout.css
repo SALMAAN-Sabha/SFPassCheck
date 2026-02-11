@@ -1,0 +1,10 @@
+.main-content {
+    padding-top: 80px;
+    /* Offset for fixed navbar */
+    /* min-height: 100vh; handled by body flex center */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Center content vertically */
+}

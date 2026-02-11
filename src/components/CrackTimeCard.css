@@ -1,0 +1,70 @@
+/* Append to existing CSS */
+
+.crack-time-card {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: none;
+}
+
+.crack-time-card h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    color: #ccc;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.crack-time-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.crack-scenario {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 1.2rem;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.2s;
+}
+
+.crack-scenario:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+    border-color: var(--secondary-color);
+}
+
+.crack-scenario .label {
+    font-weight: 600;
+    color: #fff;
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 0.2rem;
+}
+
+.crack-scenario small {
+    color: #888;
+    font-size: 0.75rem;
+    display: block;
+    margin-bottom: 0.8rem;
+}
+
+.crack-scenario .value {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+    /* Cyan */
+    text-shadow: 0 0 10px rgba(77, 255, 255, 0.4);
+}
+
+.crack-scenario .value.warning {
+    color: #ff9f1c;
+    /* Orange */
+    text-shadow: 0 0 10px rgba(255, 159, 28, 0.4);
+}
